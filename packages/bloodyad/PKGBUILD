@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/bloodyad)
+
+pkgname="bloodyad"
+pkgver=2.5.7
+pkgrel=1
+pkgdesc='Active Directory privilege escalation framework'
+arch=('any')
+groups=('security')
+url="https://github.com/CravateRouge/bloodyAD"
+depends=('python' 'python-pip' 'python-cryptography')
+install="bloodyad.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}

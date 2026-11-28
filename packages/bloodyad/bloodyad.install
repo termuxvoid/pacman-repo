@@ -1,0 +1,34 @@
+#!/bin/bash
+
+post_install() {
+set -e
+
+VENV_DIR="$PREFIX/opt/bloodyad"
+
+rm -rf "$VENV_DIR"
+mkdir -p "$PREFIX/bin" "$PREFIX/opt"
+python -m venv --system-site-packages "$VENV_DIR"
+
+# shortcut: upstream pins cryptography==44.0.2; use system cryptography
+"$VENV_DIR/bin/pip" install --disable-pip-version-check --no-deps bloodyAD==2.5.7
+"$VENV_DIR/bin/pip" install --disable-pip-version-check \
+    badldap==0.7.7 \
+    kerbad==0.5.12 \
+    winacl==0.1.9 \
+    asn1crypto==1.5.1
+
+ln -sf "$VENV_DIR/bin/bloodyAD" "$PREFIX/bin/bloodyAD"
+ln -sf "$VENV_DIR/bin/bloodyad" "$PREFIX/bin/bloodyad"
+
+"$VENV_DIR/bin/bloodyAD" --help >/dev/null
+
+echo "bloodyAD installed. Run 'bloodyAD --help'"
+return 0
+}
+
+post_remove() {
+rm -f "$PREFIX/bin/bloodyAD" "$PREFIX/bin/bloodyad"
+rm -rf "$PREFIX/opt/bloodyad"
+echo "bloodyAD removed."
+return 0
+}
