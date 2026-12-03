@@ -2,23 +2,20 @@
 # Ported from TermuxVoid APT repo (packages/termsploit)
 
 pkgname="termsploit"
-pkgver=1.0.1
-pkgrel=1
+pkgver=2.0.0
+pkgrel=0
 pkgdesc='Pentesting framework for Termux'
 arch=('any')
 groups=('security')
 url="https://github.com/Anon4You/termsploit-framework"
-depends=('git' 'curl' 'python' 'build-essential' 'cmake' 'ninja' 'libopenblas' 'libandroid-execinfo' 'patchelf' 'binutils-is-llvm' 'rust' 'jq' 'python-pillow' 'nodejs' 'qpdf' 'libiconv' 'libxml2' 'libxslt' 'dnsutils' 'whois' 'php')
+depends=('python' 'python-pip' 'python-cryptography' 'golang' 'make' 'curl' 'tar' 'qpdf' 'dnsutils' 'whois')
 install="termsploit.install"
 options=('!strip' '!debug' '!emptydirs')
-source=(termsploit-data.tar.gz)
-sha256sums=('SKIP')
 
 build() {
     return 0
 }
 
 package() {
-    mkdir -p "${pkgdir}/data/data/com.termux/files"
-    tar -xzf "${srcdir}/termsploit-data.tar.gz" -C "${pkgdir}/data/data/com.termux/files"
+    return 0
 }
