@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/termsploit)
 
 pkgname="termsploit"
-pkgver=2.0.0
+pkgver=2.1.0
 pkgrel=0
 pkgdesc='Pentesting framework for Termux'
 arch=('any')

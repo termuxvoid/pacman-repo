@@ -2,12 +2,13 @@
 
 post_install() {
 
+UPVER="${1%%-*}"
 INSTALL_DIR="$PREFIX/share/vediclang"
 REPO_URL="https://github.com/vedic-lang/vedic.git"
 BINARY="$PREFIX/bin/vedic"
 
 echo "[*] Installing Vedic Language tools..."
-git clone --depth=1 "$REPO_URL" "$INSTALL_DIR" || {
+git clone --depth=1 --branch "v${UPVER}" --config advice.detachedHead=false "$REPO_URL" "$INSTALL_DIR" || {
     echo "[!] Clone failed. Check:"
     echo "    1. Internet connection"
     echo "    2. git installation"

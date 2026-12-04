@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/ia-get)
 
 pkgname="ia-get"
-pkgver=0.2.0
+pkgver=0.3.0
 pkgrel=1
 pkgdesc='Internet Archive Downloader Tool'
 arch=('any')
