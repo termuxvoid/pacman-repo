@@ -8,7 +8,7 @@ pkgdesc='Flutter APK decompiler for Termux'
 arch=('any')
 groups=('android')
 url="https://github.com/IR0NBYTE/Jadart"
-depends=('python' 'python-pip' 'clang' 'make' 'curl' 'tar')
+depends=('python' 'python-pip' 'python-capstone' 'curl' 'tar')
 install="jadart.install"
 options=('!strip' '!debug' '!emptydirs')
 
