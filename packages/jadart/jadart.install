@@ -1,0 +1,48 @@
+#!/bin/bash
+
+post_install() {
+set -e
+
+VERSION="1.4.0"
+SHA256="26b7cb899e186da061da85b8e799c6c01ae09fa29725609ebe01026a5aa55c57"
+BUILD_DIR="$TMPDIR/jadart-build"
+PIP_INDEX="--extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary"
+
+rm -rf "$BUILD_DIR"
+mkdir -p "$BUILD_DIR"
+cd "$BUILD_DIR"
+
+curl -fsSL -o src.tar.gz "https://github.com/IR0NBYTE/Jadart/archive/refs/tags/v${VERSION}.tar.gz"
+if ! printf '%s  %s\n' "$SHA256" "src.tar.gz" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: src.tar.gz" >&2
+    rm -rf "$BUILD_DIR"
+    return 1
+fi
+tar -xzf src.tar.gz --strip-components=1
+
+echo "Installing jadart..."
+if ! python -m pip install $PIP_INDEX "./framework[disasm]"; then
+    echo "warning: capstone install failed; installing without disassembly support" >&2
+    if ! python -m pip install $PIP_INDEX ./framework; then
+        echo "error: jadart install failed" >&2
+        rm -rf "$BUILD_DIR"
+        return 1
+    fi
+fi
+
+cd / && rm -rf "$BUILD_DIR"
+
+echo "jadart ${VERSION} installed. Run 'jadart'."
+return 0
+}
+
+post_remove() {
+set -e
+
+python -m pip uninstall -y Jadart >/dev/null 2>&1 || true
+rm -f "$PREFIX/bin/jadart"
+
+echo "[*] jadart removed."
+return 0
+}
+

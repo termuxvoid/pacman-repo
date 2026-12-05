@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/jadart)
+
+pkgname="jadart"
+pkgver=1.4.0
+pkgrel=0
+pkgdesc='Flutter APK decompiler for Termux'
+arch=('any')
+groups=('android')
+url="https://github.com/IR0NBYTE/Jadart"
+depends=('python' 'python-pip' 'clang' 'make' 'curl' 'tar')
+install="jadart.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
