@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/python-capstone)
+
+pkgname="python-capstone"
+pkgver=5.0.9
+pkgrel=0
+pkgdesc='Python bindings for the Capstone disassembly framework'
+arch=('any')
+groups=('libs')
+url="https://www.capstone-engine.org/"
+depends=('python' 'python-pip' 'clang' 'make' 'pkg-config' 'curl')
+install="python-capstone.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
