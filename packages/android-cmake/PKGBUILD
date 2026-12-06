@@ -3,7 +3,7 @@
 
 pkgname="android-cmake"
 pkgver=4.1.2
-pkgrel=1
+pkgrel=2
 pkgdesc='Custom CMake 4.1.2 and Ninja for Termux (aarch64 and x86_64)'
 arch=('any')
 groups=('android')

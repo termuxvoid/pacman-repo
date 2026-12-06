@@ -3,7 +3,7 @@
 
 pkgname="android-sdk"
 pkgver=37.0.0
-pkgrel=2
+pkgrel=3
 pkgdesc='Android SDK 37.0.0 for Termux (aarch64 and x86_64)'
 arch=('any')
 groups=('android')
