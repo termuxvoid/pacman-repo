@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/ollvm-termux)
+
+pkgname="ollvm-termux"
+pkgver=21.r30
+pkgrel=1
+pkgdesc='OLLVM-style obfuscator built into LLVM/Clang 21 for Termux (aarch64 and x86_64)'
+arch=('any')
+groups=('android')
+url="https://github.com/Anon4You/ollvm-termux"
+depends=('axel' 'xz-utils' 'ca-certificates')
+install="ollvm-termux.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
