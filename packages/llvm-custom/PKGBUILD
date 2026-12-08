@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/llvm-custom)
+
+pkgname="llvm-custom"
+pkgver=21.r30
+pkgrel=1
+pkgdesc='Custom LLVM/Clang 21 toolchain for Termux (aarch64 and x86_64)'
+arch=('any')
+groups=('android')
+url="https://github.com/HomuHomu833/llvm-custom"
+depends=('axel' 'xz-utils' 'ca-certificates')
+install="llvm-custom.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
