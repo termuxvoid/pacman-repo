@@ -2,13 +2,13 @@
 # Ported from TermuxVoid APT repo (packages/hashcat)
 
 pkgname="hashcat"
-pkgver=8.0.0
+pkgver=8.1.0
 pkgrel=1
 pkgdesc='World'\''s fastest and most advanced password recovery utility'
 arch=('any')
 groups=('password')
 url="https://hashcat.net/hashcat/"
-depends=('clang' 'make' 'binutils' 'curl' 'libc++' 'libiconv' 'opencl-vendor-driver' 'python')
+depends=('clang' 'make' 'binutils' 'curl' 'tar' 'gzip' 'libc++' 'libiconv' 'opencl-vendor-driver' 'python')
 install="hashcat.install"
 options=('!strip' '!debug' '!emptydirs')
 
