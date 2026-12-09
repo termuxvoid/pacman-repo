@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/httpx)
 
 pkgname="httpx"
-pkgver=1.12.0
+pkgver=1.13.1
 pkgrel=2
 pkgdesc='Fast and Multi-Purpose HTTP Toolkit by ProjectDiscovery'
 arch=('any')

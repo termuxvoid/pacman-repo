@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/dnsrecon)
 
 pkgname="dnsrecon"
-pkgver=1.6.3
+pkgver=1.7.0
 pkgrel=0
 pkgdesc='DNS enumeration tool'
 arch=('any')
