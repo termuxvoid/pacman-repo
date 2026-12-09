@@ -2,13 +2,13 @@
 # Ported from TermuxVoid APT repo (packages/thc-hydra)
 
 pkgname="thc-hydra"
-pkgver=9.8dev
+pkgver=9.9
 pkgrel=1
-pkgdesc='Parallelized Login Cracker Supporting Numerous Protocols'
+pkgdesc='Parallelized Login Cracker with GTK GUI (xhydra)'
 arch=('any')
 groups=('net')
 url="https://github.com/vanhauser-thc/thc-hydra"
-depends=('git' 'make' 'clang' 'openssl' 'libssh' 'libssh2' 'libgcrypt' 'libidn' 'pcre' 'pcre2' 'zlib' 'sed')
+depends=('curl' 'make' 'clang' 'autoconf' 'automake' 'pkg-config' 'gtk3' 'desktop-file-utils' 'openssl' 'libssh' 'libssh2' 'libgcrypt' 'libidn' 'pcre' 'pcre2' 'zlib' 'sed' 'tar' 'gzip')
 install="thc-hydra.install"
 options=('!strip' '!debug' '!emptydirs')
 
