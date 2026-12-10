@@ -2,13 +2,13 @@
 # Ported from TermuxVoid APT repo (packages/opencode)
 
 pkgname="opencode"
-pkgver=2.5.0
-pkgrel=0
+pkgver=2.5.1
+pkgrel=1
 pkgdesc='AI‑powered coding assistant (glibc version)'
 arch=('any')
 groups=('ai')
 url="https://opencode.ai/"
-depends=('glibc' 'clang' 'python' 'curl' 'tar')
+depends=('glibc' 'clang' 'gcc-glibc' 'python' 'curl' 'tar')
 install="opencode.install"
 options=('!strip' '!debug' '!emptydirs')
 
