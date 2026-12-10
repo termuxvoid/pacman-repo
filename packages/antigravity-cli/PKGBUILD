@@ -3,7 +3,7 @@
 
 pkgname="antigravity-cli"
 pkgver=1.5.27
-pkgrel=0
+pkgrel=1
 pkgdesc='AI‑powered coding assistant (glibc wrapper for Termux)'
 arch=('any')
 groups=('ai')

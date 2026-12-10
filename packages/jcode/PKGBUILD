@@ -3,7 +3,7 @@
 
 pkgname="jcode"
 pkgver=1.5.0
-pkgrel=0
+pkgrel=1
 pkgdesc='Terminal coding agent harness'
 arch=('any')
 groups=('ai')

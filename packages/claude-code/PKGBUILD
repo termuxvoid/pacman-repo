@@ -3,7 +3,7 @@
 
 pkgname="claude-code"
 pkgver=2.1.340
-pkgrel=0
+pkgrel=1
 pkgdesc='Claude Code - AI coding assistant by Anthropic'
 arch=('any')
 groups=('ai')

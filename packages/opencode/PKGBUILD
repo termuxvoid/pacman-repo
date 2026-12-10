@@ -3,7 +3,7 @@
 
 pkgname="opencode"
 pkgver=2.5.1
-pkgrel=1
+pkgrel=2
 pkgdesc='AI‑powered coding assistant (glibc version)'
 arch=('any')
 groups=('ai')

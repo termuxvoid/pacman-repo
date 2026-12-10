@@ -3,7 +3,7 @@
 
 pkgname="laudacode"
 pkgver=0.13.3
-pkgrel=0
+pkgrel=1
 pkgdesc='Fast, lightweight AI coding agent for your terminal'
 arch=('any')
 groups=('ai')
