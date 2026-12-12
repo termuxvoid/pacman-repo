@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/waymore)
+
+pkgname="waymore"
+pkgver=8.9
+pkgrel=1
+pkgdesc='Find way more URLs from Wayback Machine, Common Crawl and more'
+arch=('any')
+groups=('recon')
+url="https://github.com/xnl-h4ck3r/waymore"
+depends=('python' 'python-pip')
+install="waymore.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
