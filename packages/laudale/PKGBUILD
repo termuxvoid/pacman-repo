@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/laudale)
+
+pkgname="laudale"
+pkgver=1.0
+pkgrel=1
+pkgdesc='SMS, call and WhatsApp OTP flood console for Termux'
+arch=('any')
+groups=('security')
+url="https://github.com/Anon4You/LaudaLe"
+depends=('curl' 'tar' 'gzip')
+install="laudale.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
