@@ -3,7 +3,7 @@
 
 pkgname="laudale"
 pkgver=1.0
-pkgrel=1
+pkgrel=2
 pkgdesc='SMS, call and WhatsApp OTP flood console for Termux'
 arch=('any')
 groups=('security')
