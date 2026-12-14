@@ -3,12 +3,12 @@
 
 pkgname="nikto"
 pkgver=2.6.1
-pkgrel=1
+pkgrel=2
 pkgdesc='Comprehensive web server scanner'
 arch=('any')
 groups=('web')
 url="https://github.com/sullo/nikto"
-depends=('perl' 'git' 'openssl' 'openssl-tool' 'clang' 'make' 'cmake' 'curl' 'pkg-config')
+depends=('perl' 'perl-net-ssleay' 'clang' 'make' 'curl' 'tar' 'gzip' 'openssl' 'openssl-tool')
 install="nikto.install"
 options=('!strip' '!debug' '!emptydirs')
 
