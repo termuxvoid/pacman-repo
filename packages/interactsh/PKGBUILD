@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/interactsh)
+
+pkgname="interactsh"
+pkgver=1.4.1
+pkgrel=1
+pkgdesc='Open-source OOB interaction gathering server and client'
+arch=('any')
+groups=('recon')
+url="https://github.com/projectdiscovery/interactsh"
+depends=('curl' 'golang' 'tar' 'gzip')
+install="interactsh.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
