@@ -3,7 +3,7 @@
 
 pkgname="mitmproxy"
 pkgver=12.3.1
-pkgrel=0
+pkgrel=1
 pkgdesc='Interactive TLS-capable intercepting HTTP proxy'
 arch=('any')
 groups=('net')
