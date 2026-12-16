@@ -2,13 +2,13 @@
 # Ported from TermuxVoid APT repo (packages/nixmux)
 
 pkgname="nixmux"
-pkgver=0.1.1
+pkgver=0.1.2
 pkgrel=1
 pkgdesc='Nix-on-Droid-style Nix environment for Termux'
 arch=('any')
 groups=('devel')
 url="https://github.com/Anon4You/nixmux"
-depends=('bash' 'coreutils' 'curl' 'tar' 'xz-utils' 'proot' 'gawk')
+depends=('bash' 'coreutils' 'wget' 'tar' 'xz-utils' 'proot' 'gawk')
 install="nixmux.install"
 options=('!strip' '!debug' '!emptydirs')
 
