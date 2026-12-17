@@ -1,0 +1,21 @@
+#!/bin/bash
+
+post_install() {
+set -e
+
+pip install --progress-bar off --no-deps "git+https://github.com/AutoRecon/AutoRecon.git@bf40763dcc58f547680645616b1ee4155baf2e7a"
+pip install --progress-bar off --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary impacket==0.10.0 colorama==0.4.6 platformdirs==4.15.1 toml==0.10.2 Unidecode==1.4.0 requests==2.34.2
+
+echo "autorecon installed. Run 'autorecon --help'"
+return 0
+}
+
+post_upgrade() {
+    post_install "$@"
+}
+
+post_remove() {
+pip uninstall -y autorecon 2>/dev/null || true
+echo "autorecon removed."
+return 0
+}
