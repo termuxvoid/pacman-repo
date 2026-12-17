@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/duplicut)
 
 pkgname="duplicut"
-pkgver=2.4
+pkgver=2.5
 pkgrel=0
 pkgdesc='Fast duplicate line remover for wordlists'
 arch=('any')

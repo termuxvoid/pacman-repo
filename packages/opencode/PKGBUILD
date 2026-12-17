@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/opencode)
 
 pkgname="opencode"
-pkgver=2.5.1
+pkgver=2.6.0
 pkgrel=2
 pkgdesc='AI‑powered coding assistant (glibc version)'
 arch=('any')

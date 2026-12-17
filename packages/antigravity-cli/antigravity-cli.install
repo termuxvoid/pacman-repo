@@ -4,11 +4,11 @@ pre_install() {
 
 ARCH=$(uname -m)
 case "$ARCH" in
-    aarch64|x86_64)
+    aarch64)
         return 0
         ;;
     *)
-        echo "Error: antigravity-cli supports only aarch64 and x86_64." >&2
+        echo "Error: antigravity-cli supports only aarch64 (ARM64)." >&2
         echo "Your architecture: $ARCH" >&2
         return 1
         ;;
@@ -17,19 +17,14 @@ esac
 
 post_install() {
 set -e
-VERSION="1.5.27"
+VERSION="1.5.32"
 PREFIX=${PREFIX:-/data/data/com.termux/files/usr}
 ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)
         ASSET="agy_cli_linux_arm64.tar.gz"
-        SHA256="bd48b7c4d813475221540ed0dc6e1b7bdc5403f7a7542dab0a7f420bd44ae54d"
+        SHA256="81645d3773b58e47a172b714110cc86ac98ff3533d60bd6169b736234817fa32"
         LD_SO="ld-linux-aarch64.so.1"
-        ;;
-    x86_64)
-        ASSET="agy_cli_linux_x64.tar.gz"
-        SHA256="7265b9b1ce68fce4e5b29e12bcfbb2c67a04c675d5b1f7698ed6d693e93422d2"
-        LD_SO="ld-linux-x86-64.so.2"
         ;;
     *)
         echo "Unsupported architecture: $ARCH" >&2
@@ -66,8 +61,7 @@ fi
 
 PATCHED_BIN="$SHARE_DIR/agy.real"
 
-# Apply patches using Python (fixed I/O)
-if [ "$ARCH" = "aarch64" ]; then
+# Apply ARM64 patches using Python (fixed I/O)
 python - << 'PYEOF' "$ORIG_BIN" "$PATCHED_BIN"
 import sys, struct, pathlib
 
@@ -128,9 +122,6 @@ for off in range(0, len(data)-12, 4):
 # Write patched binary
 pathlib.Path(dst).write_bytes(data)
 PYEOF
-else
-    cp "$ORIG_BIN" "$PATCHED_BIN"
-fi
 
 chmod +x "$PATCHED_BIN"
 rm -rf "$STAGING"
