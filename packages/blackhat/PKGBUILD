@@ -2,20 +2,20 @@
 # Ported from TermuxVoid APT repo (packages/blackhat)
 
 pkgname="blackhat"
-pkgver=1.0
+pkgver=3.0
 pkgrel=1
-pkgdesc='blackhat hacking sources'
+pkgdesc='BlackHat hacking course index'
 arch=('any')
 groups=('misc')
+url="https://github.com/Anon4You/Blackhat"
+depends=('bash' 'curl' 'gawk' 'grep')
+install="blackhat.install"
 options=('!strip' '!debug' '!emptydirs')
-source=(blackhat-data.tar.gz)
-sha256sums=('SKIP')
 
 build() {
     return 0
 }
 
 package() {
-    mkdir -p "${pkgdir}/data/data/com.termux/files"
-    tar -xzf "${srcdir}/blackhat-data.tar.gz" -C "${pkgdir}/data/data/com.termux/files"
+    return 0
 }
