@@ -2,13 +2,13 @@
 # Ported from TermuxVoid APT repo (packages/apkpatcher)
 
 pkgname="apkpatcher"
-pkgver=1.0
+pkgver=2.1.0
 pkgrel=1
-pkgdesc='Advanced APK Modification Tool '
+pkgdesc='Sign, merge, patch and re-brand Android APKs'
 arch=('any')
 groups=('android')
 url="https://github.com/Anon4You/APKpatcher"
-depends=('git' 'libxml2' 'openjdk-17' 'apkeditor' 'apksigner')
+depends=('python' 'python-pip' 'openjdk-21' 'apkeditor' 'apksigner' 'qrylz' 'hbctool')
 install="apkpatcher.install"
 options=('!strip' '!debug' '!emptydirs')
 
