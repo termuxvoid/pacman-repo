@@ -3,7 +3,7 @@
 
 pkgname="apkpatcher"
 pkgver=2.1.0
-pkgrel=1
+pkgrel=2
 pkgdesc='Sign, merge, patch and re-brand Android APKs'
 arch=('any')
 groups=('android')
