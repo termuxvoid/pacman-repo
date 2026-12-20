@@ -1,15 +1,15 @@
 # Maintainer: Alienkrishn [Anon4You]
-# Ported from TermuxVoid APT repo (packages/opencode)
+# Ported from TermuxVoid APT repo (packages/opencode-glibc)
 
-pkgname="opencode"
+pkgname="opencode-glibc"
 pkgver=2.6.6
-pkgrel=2
+pkgrel=1
 pkgdesc='AI‑powered coding assistant (glibc version)'
 arch=('any')
 groups=('ai')
 url="https://opencode.ai/"
 depends=('glibc' 'clang' 'gcc-glibc' 'python' 'curl' 'tar')
-install="opencode.install"
+install="opencode-glibc.install"
 options=('!strip' '!debug' '!emptydirs')
 
 build() {
