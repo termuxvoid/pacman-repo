@@ -3,12 +3,12 @@
 
 pkgname="apkpatcher"
 pkgver=2.1.0
-pkgrel=2
+pkgrel=3
 pkgdesc='Sign, merge, patch and re-brand Android APKs'
 arch=('any')
 groups=('android')
 url="https://github.com/Anon4You/APKpatcher"
-depends=('python' 'python-pip' 'openjdk-21' 'apkeditor' 'apksigner' 'qrylz' 'hbctool')
+depends=('python' 'python-pip' 'openjdk-21' 'apkeditor' 'apksigner' 'qrylz' 'hbctool' 'dex2c')
 install="apkpatcher.install"
 options=('!strip' '!debug' '!emptydirs')
 
