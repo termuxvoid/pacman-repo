@@ -3,7 +3,7 @@
 post_install() {
 set -e
 
-VERSION="v3.100.1"
+VERSION="v3.100.2"
 BUILD_DIR="$TMPDIR/trufflehog-build"
 
 mkdir -p "$BUILD_DIR"

@@ -18,7 +18,7 @@ esac
 post_install() {
 set -e
 
-VERSION="2.1.351"
+VERSION="2.1.353"
 ARCH=$(uname -m)
 case "$ARCH" in
     aarch64)

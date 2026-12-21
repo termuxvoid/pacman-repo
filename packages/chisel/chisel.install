@@ -3,7 +3,7 @@
 post_install() {
 set -e
 
-VERSION="v1.13.0"
+VERSION="v1.13.1"
 BUILD_DIR="$TMPDIR/chisel-build"
 
 rm -rf "$BUILD_DIR"
