@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/rust-anything)
+
+pkgname="rust-anything"
+pkgver=6.3.0
+pkgrel=1
+pkgdesc="Verify Rust ports against the original program's behavior"
+arch=('any')
+groups=('devel')
+url="https://github.com/erkamyaman/rust-anything"
+depends=('git' 'rust' 'make' 'clang')
+install="rust-anything.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}

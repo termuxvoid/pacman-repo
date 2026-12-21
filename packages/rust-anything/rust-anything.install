@@ -1,0 +1,31 @@
+#!/bin/bash
+
+post_install() {
+set -e
+
+VERSION="6.3.0"
+
+echo "Building rust-anything ${VERSION}..."
+
+git clone --depth 1 --branch "v${VERSION}" https://github.com/erkamyaman/rust-anything.git "$TMPDIR/rust-anything" || return 1
+cd "$TMPDIR/rust-anything"
+
+RUSTFLAGS="-C opt-level=z" cargo build --release || return 1
+
+install -Dm755 target/release/rust-anything "$PREFIX/bin/rust-anything" || return 1
+
+rm -rf "$TMPDIR/rust-anything"
+
+echo "rust-anything installed successfully."
+return 0
+}
+
+post_upgrade() {
+    post_install "$@"
+}
+
+post_remove() {
+    rm -f "$PREFIX/bin/rust-anything"
+    echo "rust-anything completely removed."
+    return 0
+}
