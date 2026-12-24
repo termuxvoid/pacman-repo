@@ -8,7 +8,7 @@ pkgdesc='Automated cookie-stealer WebView APK generator'
 arch=('any')
 groups=('security')
 url="https://github.com/Anon4You/the-theif"
-depends=('apksigner' 'apkeditor' 'python' 'python-pip' 'curl')
+depends=('apksigner' 'apkeditor' 'openjdk-21' 'python' 'python-pip' 'curl')
 install="the-theif.install"
 options=('!strip' '!debug' '!emptydirs')
 
