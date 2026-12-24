@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/kilocode)
+
+pkgname="kilocode"
+pkgver=7.11.3
+pkgrel=1
+pkgdesc='Open source AI coding agent for the CLI (glibc version)'
+arch=('any')
+groups=('ai')
+url="https://github.com/Kilo-Org/kilocode"
+depends=('glibc' 'clang' 'gcc-glibc' 'curl' 'tar' 'ca-certificates')
+install="kilocode.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
