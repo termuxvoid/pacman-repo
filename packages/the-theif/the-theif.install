@@ -1,14 +1,35 @@
 #!/bin/bash
 
 post_install() {
-pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary rich
-mkdir -p ~/the-theif
-printf "\n\nthe-theif is installed...\nReport issus at telegram.me/nullxvoid"
+set -e
+
+VERSION="2.2.0"
+WHEEL="the_theif-${VERSION}-py3-none-any.whl"
+URL="https://github.com/Anon4You/the-theif/releases/download/v${VERSION}/${WHEEL}"
+SHA256="d9e8a3f88fb07227861e8e4cbc94532527375a1ec5f4fd2e3e2565cec6a6d71d"
+
+curl -fsSL -o "$TMPDIR/$WHEEL" "$URL" || return 1
+if ! printf '%s  %s\n' "$SHA256" "$TMPDIR/$WHEEL" | sha256sum -c - >/dev/null; then
+    echo "checksum mismatch: $WHEEL" >&2
+    rm -f "$TMPDIR/$WHEEL"
+    return 1
+fi
+
+pip install --extra-index-url https://termux-user-repository.github.io/pypi/ --prefer-binary --force-reinstall "$TMPDIR/$WHEEL" || return 1
+rm -f "$TMPDIR/$WHEEL"
+
+mkdir -p "$HOME/the-theif"
+echo "the-theif ${VERSION} installed. Run 'the-theif --check' to verify."
+return 0
 }
 
-post_remove() {
-rm -rf ~/the-theif/
-rm -rf ~/.config/the-theif.conf
-echo "unistalled finish.."
+post_upgrade() {
+    post_install "$@"
 }
 
+pre_remove() {
+    pip uninstall -y the-theif 2>/dev/null || true
+    rm -rf "$HOME/the-theif" "$HOME/.config/the-theif.conf"
+    echo "the-theif completely removed."
+    return 0
+}
