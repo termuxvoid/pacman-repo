@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/laudacode)
 
 pkgname="laudacode"
-pkgver=0.13.6
+pkgver=0.14.0
 pkgrel=1
 pkgdesc='Tiny, fast AI coding agent built for Termux on Android'
 arch=('any')
