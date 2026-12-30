@@ -1,0 +1,21 @@
+# Maintainer: Alienkrishn [Anon4You]
+# Ported from TermuxVoid APT repo (packages/decepticon)
+
+pkgname="decepticon"
+pkgver=2.2.2
+pkgrel=1
+pkgdesc='Autonomous Hacking Agent for Red Team (CLI launcher)'
+arch=('any')
+groups=('ai')
+url="https://decepticon.red"
+depends=('curl' 'python')
+install="decepticon.install"
+options=('!strip' '!debug' '!emptydirs')
+
+build() {
+    return 0
+}
+
+package() {
+    return 0
+}
