@@ -2,7 +2,7 @@
 # Ported from TermuxVoid APT repo (packages/blood)
 
 pkgname="blood"
-pkgver=0.0.28
+pkgver=0.0.30
 pkgrel=1
 pkgdesc='A stupidly fast language for building anything on Termux'
 arch=('any')
